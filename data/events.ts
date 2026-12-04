@@ -7,7 +7,23 @@ type Event = {
   eventUrl: string;
 };
 
-export const events: Event[] = [  
+export const events: Event[] = [
+  {
+    date: '10/12/2026',
+    time: '19:00',
+    title: "The mob is dead, long live the mob!",
+    location: 'FoRTH, Step-C Building',
+    locationUrl: 'https://goo.gl/maps/ZpCiitT3yDCcpumd9',
+    eventUrl: 'https://www.meetup.com/devstaff/events/317591627/'
+  },
+  {
+    date: '12/11/2026',
+    time: '19:00',
+    title: "Structured Networking & Community Vision",
+    location: 'FoRTH, Step-C Building',
+    locationUrl: 'https://goo.gl/maps/ZpCiitT3yDCcpumd9',
+    eventUrl: 'https://www.meetup.com/devstaff/events/317297113/'
+  },
   {
     date: '08/10/2026',
     time: '19:00',
